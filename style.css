@@ -1,0 +1,76 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(#d9f7f7, #ffffff);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* HEADER */
+.header {
+  width: 90%;
+  max-width: 400px;
+  margin-top: 20px;
+}
+
+/* BUSCADOR */
+.search {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.search input {
+  padding: 8px;
+  border-radius: 5px;
+  border: none;
+}
+
+.search button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  background: #5f8f6f;
+  color: white;
+  cursor: pointer;
+}
+
+/* CAJA DEL CLIMA */
+.weather-box {
+  margin-top: 30px;
+  width: 85%;
+  max-width: 320px;
+  height: 220px;
+
+  border: 10px solid #5f8f6f;
+  border-radius: 8px;
+
+  background: linear-gradient(#4fa3e3, #2b6dbb);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  color: white;
+}
+
+.city {
+  font-size: 1.2rem;
+}
+
+.temp {
+  font-size: 4rem;
+  font-weight: bold;
+}
+
+.condition {
+  font-size: 1rem;
+  opacity: 0.9;
+}
